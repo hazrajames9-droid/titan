@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Titan IDE</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_editor">Editor</string>
+    <string name="nav_explorer">Explorer</string>
+    <string name="nav_ai">AI</string>
+    <string name="nav_terminal">Terminal</string>
+    <string name="nav_build">Build</string>
+    <string name="nav_github">GitHub</string>
+    <string name="nav_settings">Settings</string>
+</resources>
